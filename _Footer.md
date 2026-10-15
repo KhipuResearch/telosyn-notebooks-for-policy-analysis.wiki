@@ -1,0 +1,1 @@
+© 2026 Deloatch, Williams, Faison & Parker, LLLP. All rights reserved. Property of Deloatch, Williams, Faison & Parker, LLLP; exclusively licensed to Telosyn, Inc. Khipu℠ is a service mark of Telosyn, Inc. · contact@telosyn.co
