@@ -20,8 +20,9 @@ These six names are the complete set the corpus will read. They are declared as 
 Not in the repository. Copy the template somewhere outside the tree and point the corpus at it:
 
 ```bash
-cp .env.example <operator-path>/tutorials.env     # fill in your keys
-export KRL_SECRETS_PATH=<operator-path>/tutorials.env
+mkdir -p ~/.config/telosyn-notebooks
+cp .env.example ~/.config/telosyn-notebooks/keys.env     # fill in your keys
+export KRL_SECRETS_PATH=~/.config/telosyn-notebooks/keys.env
 ```
 
 A file that also holds other secrets is safe to point at: only the six names above are ever read, and anything else in the file is never opened. If a notebook needs only `CENSUS_API_KEY`, that is the only key it loads.

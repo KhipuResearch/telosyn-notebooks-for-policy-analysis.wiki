@@ -24,7 +24,18 @@ A `CITATION.cff` file is in the repository root; GitHub renders it as "Cite this
 
 ## Marks
 
-Khipu℠ is a service mark of Telosyn, Inc. KR-Labs™, KRL Model Zoo™, REMSOM™, Khipu Research Labs™, Nemoclaw™ and Interface Doctrine™ are trademarks of Telosyn, Inc. The Telosyn logo and wordmark in `assets/brand/` are displayed in the repository to identify its source; their presence is display, not a licence, and they may not be copied, altered or reused. The `MARKS` section of the LICENSE is the governing text.
+Khipu℠ is a service mark of Telosyn, Inc.
+
+KR-Labs™, KRL Model Zoo™, REMSOM™, Khipu Research Labs™,
+and Interface Doctrine™ are trademarks of Telosyn, Inc.
+
+Nothing in this license grants any right to use these marks, or any other
+mark, name or logo of Telosyn, Inc., whether registered or unregistered.
+Public visibility of this repository confers no such right.
+
+The Telosyn logo and wordmark in assets/brand/ are displayed in this
+repository to identify its source. Their presence here is display, not a
+license; they may not be copied, altered or reused.
 
 ## Asking for something the licence does not grant
 
